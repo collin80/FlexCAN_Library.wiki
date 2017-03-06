@@ -1,6 +1,5 @@
 If you want to receive only a specific CAN ID, you need to set the filter at least for two mailboxes:
-`
-#include <FlexCAN.h>
+`#include <FlexCAN.h>
 
 void setup() {
   Can0.begin();
@@ -35,7 +34,6 @@ void print_can_message(CAN_message_t msg) {
     Serial.print(" ");
   }
   Serial.println();
-}
-`
+}`
 
 Hopefully, it will be fixed soon. Thanks!
