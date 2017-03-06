@@ -1,5 +1,5 @@
 If you want to receive only a specific CAN ID, you need to set the filter at least for two mailboxes:
-`    #include <FlexCAN.h>
+`       #include <FlexCAN.h>
 
    void setup() {
      Can0.begin();
@@ -15,7 +15,7 @@ If you want to receive only a specific CAN ID, you need to set the filter at lea
      }
      Can0.setFilter(test_filter, 0);
      Can0.setFilter(test_filter, 1); // without this does not work
-   }
+      }
 
     void loop() {
      CAN_message_t inMsg;
